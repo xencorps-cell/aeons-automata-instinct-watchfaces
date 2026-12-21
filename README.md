@@ -168,6 +168,13 @@ in the folder; the watch only ever opens the active one.
 
 Eject, unplug, wait for the next minute tick. ◆
 
+## ◆ KNOWN QUIRK
+
+Occasionally a stock UI element draws over the custom face: a number
+appearing at the right edge then disappearing, or a popup covering
+part of the face. It clears on the next minute repaint. Cosmetic
+only, nothing is broken. NO ERROR, except that one.
+
 ## ◆ CREDITS
 
 - [OpenInstinct](https://github.com/mil-orb/OpenInstinct) — the
