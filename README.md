@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="ÆON Instinct Faces — six 1-bit watchfaces" width="100%">
+  <img src="banner.png" alt="ÆONS Instinct Faces — six 1-bit watchfaces" width="100%">
 </p>
 
 <p align="center">
